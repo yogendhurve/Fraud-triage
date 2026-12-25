@@ -1,0 +1,300 @@
+{
+  "categories": {
+    "product": [
+      "C",
+      "H",
+      "R",
+      "S",
+      "W"
+    ],
+    "card_network": [
+      "american express",
+      "discover",
+      "mastercard",
+      "missing",
+      "visa"
+    ],
+    "card_type": [
+      "charge card",
+      "credit",
+      "debit",
+      "debit or credit",
+      "missing"
+    ],
+    "buyer_email": [
+      "aim.com",
+      "anonymous.com",
+      "aol.com",
+      "att.net",
+      "bellsouth.net",
+      "cableone.net",
+      "centurylink.net",
+      "cfl.rr.com",
+      "charter.net",
+      "comcast.net",
+      "cox.net",
+      "earthlink.net",
+      "embarqmail.com",
+      "frontier.com",
+      "frontiernet.net",
+      "gmail",
+      "gmail.com",
+      "gmx.de",
+      "hotmail.co.uk",
+      "hotmail.com",
+      "hotmail.de",
+      "hotmail.es",
+      "hotmail.fr",
+      "icloud.com",
+      "juno.com",
+      "live.com",
+      "live.com.mx",
+      "live.fr",
+      "mac.com",
+      "mail.com",
+      "me.com",
+      "missing",
+      "msn.com",
+      "netzero.com",
+      "netzero.net",
+      "optonline.net",
+      "outlook.com",
+      "outlook.es",
+      "prodigy.net.mx",
+      "protonmail.com",
+      "ptd.net",
+      "q.com",
+      "roadrunner.com",
+      "rocketmail.com",
+      "sbcglobal.net",
+      "sc.rr.com",
+      "servicios-ta.com",
+      "suddenlink.net",
+      "twc.com",
+      "verizon.net",
+      "web.de",
+      "windstream.net",
+      "yahoo.co.jp",
+      "yahoo.co.uk",
+      "yahoo.com",
+      "yahoo.com.mx",
+      "yahoo.de",
+      "yahoo.es",
+      "yahoo.fr",
+      "ymail.com"
+    ],
+    "recipient_email": [
+      "aim.com",
+      "anonymous.com",
+      "aol.com",
+      "att.net",
+      "bellsouth.net",
+      "cableone.net",
+      "centurylink.net",
+      "cfl.rr.com",
+      "charter.net",
+      "comcast.net",
+      "cox.net",
+      "earthlink.net",
+      "embarqmail.com",
+      "frontier.com",
+      "frontiernet.net",
+      "gmail",
+      "gmail.com",
+      "gmx.de",
+      "hotmail.co.uk",
+      "hotmail.com",
+      "hotmail.de",
+      "hotmail.es",
+      "hotmail.fr",
+      "icloud.com",
+      "juno.com",
+      "live.com",
+      "live.com.mx",
+      "live.fr",
+      "mac.com",
+      "mail.com",
+      "me.com",
+      "missing",
+      "msn.com",
+      "netzero.com",
+      "netzero.net",
+      "optonline.net",
+      "outlook.com",
+      "outlook.es",
+      "prodigy.net.mx",
+      "protonmail.com",
+      "ptd.net",
+      "q.com",
+      "roadrunner.com",
+      "rocketmail.com",
+      "sbcglobal.net",
+      "sc.rr.com",
+      "scranton.edu",
+      "servicios-ta.com",
+      "suddenlink.net",
+      "twc.com",
+      "verizon.net",
+      "web.de",
+      "windstream.net",
+      "yahoo.co.jp",
+      "yahoo.co.uk",
+      "yahoo.com",
+      "yahoo.com.mx",
+      "yahoo.de",
+      "yahoo.es",
+      "yahoo.fr",
+      "ymail.com"
+    ],
+    "device_type": [
+      "desktop",
+      "missing",
+      "mobile"
+    ]
+  },
+  "threshold": 0.415958970785141,
+  "model_latency_ms_median": 3.267549996962771,
+  "rows": {
+    "train": 413378,
+    "validation": 88581,
+    "test": 88581
+  },
+  "results": {
+    "validation": {
+      "rule: biggest amounts first": {
+        "roc_auc": 0.512951781978191,
+        "pr_auc": 0.04035734250236736,
+        "budget_0.5%": {
+          "alerts": 444,
+          "precision": 0.033783783783783786,
+          "recall": 0.004930966469428008,
+          "fraud_amount_caught": 0.07469052776871662
+        },
+        "budget_1.0%": {
+          "alerts": 885,
+          "precision": 0.03389830508474576,
+          "recall": 0.009861932938856016,
+          "fraud_amount_caught": 0.11285631645455976
+        },
+        "budget_2.0%": {
+          "alerts": 1770,
+          "precision": 0.0672316384180791,
+          "recall": 0.0391190006574622,
+          "fraud_amount_caught": 0.2800703055474371
+        }
+      },
+      "logistic regression": {
+        "roc_auc": 0.7856180772981207,
+        "pr_auc": 0.16458250626371154,
+        "budget_0.5%": {
+          "alerts": 444,
+          "precision": 0.3333333333333333,
+          "recall": 0.04865220249835635,
+          "fraud_amount_caught": 0.026407391066042646
+        },
+        "budget_1.0%": {
+          "alerts": 885,
+          "precision": 0.3220338983050847,
+          "recall": 0.09368836291913216,
+          "fraud_amount_caught": 0.05189416829754671
+        },
+        "budget_2.0%": {
+          "alerts": 1770,
+          "precision": 0.2774011299435028,
+          "recall": 0.1614069690992768,
+          "fraud_amount_caught": 0.09222732577792714
+        }
+      },
+      "xgboost": {
+        "roc_auc": 0.8238863831016128,
+        "pr_auc": 0.23515297937142282,
+        "budget_0.5%": {
+          "alerts": 444,
+          "precision": 0.49324324324324326,
+          "recall": 0.07199211045364892,
+          "fraud_amount_caught": 0.1422332234540158
+        },
+        "budget_1.0%": {
+          "alerts": 885,
+          "precision": 0.42259887005649716,
+          "recall": 0.12294543063773833,
+          "fraud_amount_caught": 0.18915279273215688
+        },
+        "budget_2.0%": {
+          "alerts": 1770,
+          "precision": 0.34350282485875705,
+          "recall": 0.19986850756081526,
+          "fraud_amount_caught": 0.273640639192654
+        }
+      }
+    },
+    "test": {
+      "rule: biggest amounts first": {
+        "roc_auc": 0.4731715674369152,
+        "pr_auc": 0.03712227931551147,
+        "budget_0.5%": {
+          "alerts": 442,
+          "precision": 0.03167420814479638,
+          "recall": 0.0045410314628608495,
+          "fraud_amount_caught": 0.05790959657650676
+        },
+        "budget_1.0%": {
+          "alerts": 887,
+          "precision": 0.04171364148816235,
+          "recall": 0.012001297437560817,
+          "fraud_amount_caught": 0.11699421442142018
+        },
+        "budget_2.0%": {
+          "alerts": 1774,
+          "precision": 0.052423900789177004,
+          "recall": 0.030165423289004217,
+          "fraud_amount_caught": 0.234723040726086
+        }
+      },
+      "logistic regression": {
+        "roc_auc": 0.775530387999736,
+        "pr_auc": 0.10343784255423162,
+        "budget_0.5%": {
+          "alerts": 442,
+          "precision": 0.23755656108597284,
+          "recall": 0.03405773597145637,
+          "fraud_amount_caught": 0.031281640649787106
+        },
+        "budget_1.0%": {
+          "alerts": 887,
+          "precision": 0.22322435174746336,
+          "recall": 0.06422315926046059,
+          "fraud_amount_caught": 0.04482705926028119
+        },
+        "budget_2.0%": {
+          "alerts": 1774,
+          "precision": 0.2153325817361894,
+          "recall": 0.12390528705806034,
+          "fraud_amount_caught": 0.07522769800848653
+        }
+      },
+      "xgboost": {
+        "roc_auc": 0.8133965545944488,
+        "pr_auc": 0.20157784246386032,
+        "budget_0.5%": {
+          "alerts": 442,
+          "precision": 0.4479638009049774,
+          "recall": 0.06422315926046059,
+          "fraud_amount_caught": 0.11746382898363125
+        },
+        "budget_1.0%": {
+          "alerts": 887,
+          "precision": 0.399098083427283,
+          "recall": 0.11482322413233863,
+          "fraud_amount_caught": 0.16933560070559284
+        },
+        "budget_2.0%": {
+          "alerts": 1774,
+          "precision": 0.32074408117249154,
+          "recall": 0.18456049302627311,
+          "fraud_amount_caught": 0.23692771750195735
+        }
+      }
+    }
+  }
+}
